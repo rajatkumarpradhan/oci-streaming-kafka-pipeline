@@ -1,0 +1,6 @@
+{
+  "_comment": "SIMULATED sample stream config, hand-written to demo the auditor. Not an exported OCI object.",
+  "stream": {"name": "orders", "partitions": 2, "retention_hours": 24},
+  "pool": {"private_endpoint": true, "auto_create_topics": false},
+  "auth": {"mechanism": "RESOURCE_PRINCIPAL"}
+}
